@@ -8,3 +8,5 @@ er moet nog informatie zijn om de tabellen te maken
 
 
 verbinding met de server???
+
+!!!negeer de OLD folder!!!
